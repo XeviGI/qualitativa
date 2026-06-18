@@ -1,3 +1,5 @@
+"use client"
+
 import React, { useState } from 'react';
 import { Mic, Send, ChevronRight, User, Target, Award, FileText } from 'lucide-react';
 
